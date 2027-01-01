@@ -8,7 +8,6 @@ Hoje estou me especializando em **Dados**: estudo **Python** e **SQL** numa tril
 🔗 LinkedIn: https://www.linkedin.com/in/guilherme-clemente-oliveira/
 
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=guilherme-c-o&theme=dracula&show_icons=true)
 
 <div>
 <a href="https://github.com/guilherme-c-o">
